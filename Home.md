@@ -5,7 +5,7 @@ Above are model exemple for create spell in "New Page"! The model exemple are en
 
 
 Spell Model:<br/><br/>
- **Title : "Nome Spell [Spheres + Nivel]"**<br/>
+ **Title : "Name Spell [Spheres + Nivel]"**<br/>
  **Body:** <br/><br/>
   Tradition: _(Name your tradition or any)_<br/>
   Successes/Difficulty : 4 / 6<br/>
