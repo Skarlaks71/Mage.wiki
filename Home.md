@@ -1,7 +1,7 @@
 # Welcome to the Wikia SpellBook for Mage: the Ascension!
 
 This wikia serves for you create your spell or view spells created for other player and use in your chronicles.
-Above are model exemple for create spell in "New Page"!
+Above are model exemple for create spell in "New Page"! The model exemple are english, but write your effects in your language! 
 
 
 Spell Model:<br/><br/>
