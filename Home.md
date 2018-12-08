@@ -1,1 +1,1 @@
-Welcome to the Fichas wiki!
+Welcome to the Wikia SpellBook for Mage: the Ascension!
