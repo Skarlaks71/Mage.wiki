@@ -1,0 +1,8 @@
+**Tradition:** Ordem de Hermes/ Casa Flambeau<br/>
+**Successes/Difficulty :** 1 / 6 <br/>
+**Focus:** 2 Pentagramas, 1 Fogueira, e algum material inflamável.<br/>
+**Description:** Conflagração permite que o mago comece com uma faísca e rapidamente termine com uma conflagração. Acendendo uma fogueira na intersecção de dois pentagramas interconectados, um de Marte e um de Plutão, o mago compele a chama a passear pelos fios do destino que a fazem crescer mais rápida e eficientemente: o vento está soprando na direção certa, uma faísca salta para o material mais inflamável à disposição, um borrifo de água simplesmente espalha as brasas em chamas para todas as direções, etc.<br/>
+Para magos excessivamente poderosos, existe a opção de simplesmente usar Matéria 5 (muitas vezes focada através de um tipo de óleo preparado alquimicamente ou o pentagrama de Júpiter) para aumentar a inflamabilidade de todos os materiais próximos ao ponto de combustão explosiva para alcançar este mesmo Efeito. Aqueles com meios menos grandiosos podem usar focos similares para transformar materiais básicos (tais como tijolos, vidro e pedra), usando Matéria 2, Forças 2, em substâncias mais combustíveis sempre que forem tocadas pelas chamas.<br/>
+**System:** Apenas um sucesso é necessário para fazer este Efeito funcionar, mas mais sucessos podem fazer com que uma chama menor resulte num violento inferno dentro de aproximadamente cinco turnos (ou menos se calhar de estar próximo a um depósito de combustível, madeireira ou fábrica de papel, por exemplo). De fato, esta rotina é ocasionalmente tão efetiva que não dá tempo suficiente a seu autor para escapar. Ah, a vida como um Flambeau...<br/>
+**Requirements:** -- <br/>
+**Create by:** Livro de Tradição: Ordem de Hermes <br/>
