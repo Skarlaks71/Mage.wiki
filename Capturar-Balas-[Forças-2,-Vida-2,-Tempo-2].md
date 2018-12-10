@@ -1,0 +1,7 @@
+**Tradition:** Irmandade de Akasha <br/>
+**Successes/Difficulty :** Mais que o atacante / 7 <br/>
+**Focus:** Do, Artes Marciais <br/>
+**Description:** <br/> Para os mestres de artes marciais, a habilidade de capturar flechas, facas, ou lanças no ar, providencia uma lendária mensão de suas habilidades praticas. Mas ninguém é capaz de capturar balas... ou é? A Tradição dos Akasha, claro, refinou muito esta técnica quando os Cinco Dragões do Metal trouxeram suas odiosas armas de fogo para o campo de batalha na China. E embora a velocidade e poder de parada de muitas armas tenha crescido geometricamente desde o começo de sua inovação, qualquer coisa é possível com o suficiente entendimento do caminho.<br/>
+**System:** <br/> Com a adição de Forças 2/Vida 2/Tempo 2 o efeito _**Cortar Flechas (veja Capitulo Nove, p. 428)**_ ,a Tao-shin pode de fato capturar balas. Forças diminuem a energia cinética da bala, Vida enrijece a pele contra o projetio, e Tempo da uma velocidade de irreflexos rápidos ao personagem, inacreditável. Os Magos Akasha quando atacados podem realisar este efeito, focando através do Do, e então testam _**destreza + Do**_, como se isso fosse uma esquiva em um tiroteio. Se obter mais sucessos que o atacante, ele captura as balas antes que elas o capturem. Essa magia é vulgar ou coincidente dependendo da região ou lugar que o artista se encontra. <br/>
+**Requirements:** Do ou Artes Marciais 4+ <br/>
+**Create by:** Mago: A Ascensão, Edição de Aniversário 20 anos <br/>
