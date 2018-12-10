@@ -1,0 +1,7 @@
+**Tradition**: Adeptos da Virtualidade ou Qualquer.<br/> 
+**Successes/Difficulty :** 1+ / 6 <br/> 
+**Focus:** fios, cabos usb, chips, placa de dados, smartphone, etc..<br/> 
+**Description:** <br/> Sempre que você olhar fora da janela do seu quarto de hotel, verá os postes de luz brilhantes da cidade, os admiráveis letreiros de neon da the Strip ou olhando para as maravilhas eletrônicas do Fremont Street Experience, milhares de sinais de faiscas roubando seus sentidos por onde você ande. Mas se uma dessas mensagens fossem deixadas pra você? Certos hackers entre os Adeptos da Virtualidade trilham essa ideia de deixar comunicações no brilho Cidade da Luz. <br/> 
+**System:** <br/> O mago deixa a mensagem a outra pessoa para aparecer somente quando a pessoa passar próxima ao neon em questão. Naquele momento a frequência do sinal muda o brilho atual para o da mensagem guardada. Se o mago também empregar Correspondência 3, então ele pode configurar a mensagem para qualquer lugar na cidade de Las Vegas, estando em um recipiente dentro da área metropolitana ou se o alvo já vive na cidade, caso deseje também o mago pode empregar Matéria 3, para mudar a forma do neon ao qual a matéria é exibida. Por mais suspeito que pareça esse efeito é coincidente e o tempo e a distância devem ser adicionados ao sucessos à mais. <br/>
+**Requirements:** Cidade com luz <br/>
+**Create by:** The Fallen Tower: Las Vegas <br/>
