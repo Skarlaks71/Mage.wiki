@@ -1,0 +1,7 @@
+**Tradition:** Adeptos da Virtualidade or Tecnomagos <br/>
+**Successes/Difficulty :** Hack teste <br/>
+**Focus:** Pass Card, Normal/Mini/Micro/Computador, Smartphone. <br/>
+**Description:** <br/> Se você já assistiu algum filme de ação ou ficção cientifica na ultima década, então você provavelmente já viu o hacker/ladrão/magico colocando uma pequena caixa preta ou cartão em uma trava de segurança, e poucos segundos depois as luzes se acendem, os números ficam embaralhados e então toca um som e a trava está aberta. <br/>
+**System:** <br/> Em termos de jogo a pequena caixa preta permite ao mago com Correspondência 2, Forças 2 e Mente 2 tentar hackear os sistemas de segurança aos quais ele não pode alcançar. Desde é claro que ele tenha acesso a rede no local que ele está e seja bem sucedido em um teste de hack - _**veja Hacking no Capitulo Nove, p. 403.**_ Tecnicamente este efeito seria vulgar, contudo a Pequena Caixa Preta é coincidente já que o personagem está apenas usando uma tecnologia avançada para craquear o sistema que você costuma ver direto nos filmes <br/>
+**Requirements:** Presença de Internet, Ou redes móvel. Ou seja, está online. <br/>
+**Create by:** Mago a Ascensão Edição de Aniversário 20 anos <br/>
