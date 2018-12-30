@@ -1,0 +1,8 @@
+**Tradition:** Culto do Êxtase <br/>
+**Successes/Difficulty :** 1+ / 6 <br/>
+**Focus:** Drogas alucinógenas quimicamente autoinduzidas <br/>
+**Description:** <br/> Os praticantes das artes extáticas afirmam que as alucinações quimicamente induzidas revelam a verdade das coisas. Por esta rasão, este estado alterado os permite ver o passado mundano e obvio, no reino da pura verdade. Com isso os estaticos podem ver as pessoas como elas realmente são. Aqueles que são perversos, são revelados sendo perversos, aqueles que são fracos, são mostrados como as coisas fracas fracas que são, e aqueles homens poderosos aparecem como gigantes irradiantes. <br/> 
+Como o mago atualmente ver a verdadeira forma dos outros a sua percepção. Um firme antisistema Cultista deverá ver um policial como um reforço nazista, se for um policial corrupto ele poderá ver dinheiro caindo de seus bolsos. Algumas vezes as imagens são profundamente pessoais, como um agente tecnocrata escondido ser visto como o valentão de sua antiga escola.<br/>
+**System:** <br/> O mago pode pegar pequenos pedaços de informação das pessoas que estão ao seu redor, essas informações estão apresentadas em metáforas e camadas de simbolismo. A ordem das informações dependem da natureza do alvo, sendo estas imagens bem arquetipadas e fantasiosas variando Mago para Mago. Adicionando vida a essa rotina também é possível ver o estado físico da pessoa. Cada sucesso neste efeito afeta uma pessoa diferente ou aumenta o tempo de duração. <br/>
+**Requirements:** -- <br/>
+**Create by:** Livro de Tradição: Culto do Êxtase <br/>
