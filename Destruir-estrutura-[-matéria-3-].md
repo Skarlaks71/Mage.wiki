@@ -1,4 +1,4 @@
-**Tradition :** Eutanatoi  <br/><br/>
+**Tradition :** Qualquer  <br/><br/>
 **Successes/Difficulty :**  variavel / 6 <br/><br/>
 **Focus :** Inscrições, Mantras, Entalhes.  <br/><br/>
 **Description :** O mago usa seu conhecimento dos Padrões da Matéria para quebrar estruturas pelo estilhaçamento de seus Padrões, o operador destrói o mais rapidamente possível o objeto. Note que o material não é desintegrado, mas simplesmente quebrado e dispersado em minúsculos pedacinhos virando quase poeira.<br/><br/>
